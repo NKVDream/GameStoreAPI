@@ -1,0 +1,161 @@
+[
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoDirtyReadProblem",
+    "RelativePath": "api/TransactionDemo/demo/dirty-read/problem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoDirtyReadSolution",
+    "RelativePath": "api/TransactionDemo/demo/dirty-read/solution",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoLostUpdateProblem",
+    "RelativePath": "api/TransactionDemo/demo/lost-update/problem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoLostUpdateSolution",
+    "RelativePath": "api/TransactionDemo/demo/lost-update/solution",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoNonRepeatableReadProblem",
+    "RelativePath": "api/TransactionDemo/demo/non-repeatable-read/problem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoNonRepeatableReadSolution",
+    "RelativePath": "api/TransactionDemo/demo/non-repeatable-read/solution",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoPhantomReadProblem",
+    "RelativePath": "api/TransactionDemo/demo/phantom-read/problem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "DemoPhantomReadSolution",
+    "RelativePath": "api/TransactionDemo/demo/phantom-read/solution",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "FixedPurchase",
+    "RelativePath": "api/TransactionDemo/fixed",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "gameId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "ProblematicPurchase",
+    "RelativePath": "api/TransactionDemo/problem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "gameId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.TransactionDemoController",
+    "Method": "GetState",
+    "RelativePath": "api/TransactionDemo/state/{gameId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "gameId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "GameStoreAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[GameStoreAPI.WeatherForecast, GameStoreAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

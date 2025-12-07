@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\controllers\\transactiondemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\controllers\\transactiondemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\services\\transactiondemoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\services\\transactiondemoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|d:\\code related\\gamestoreapi\\gamestoreapi\\gamestoreapi\\gamestoreapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2DAE2852-94F6-4710-979F-6E912FD6B278}|GameStoreAPI\\GameStoreAPI.csproj|solutionrelative:gamestoreapi\\gamestoreapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Services\\DatabaseService.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "GameStoreAPI\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAOoBAAAAAAAAAAAIwBkCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:54:49.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransactionDemoController.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Controllers\\TransactionDemoController.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Controllers\\TransactionDemoController.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Controllers\\TransactionDemoController.cs",
+              "RelativeToolTip": "GameStoreAPI\\Controllers\\TransactionDemoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:51:09.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionDemoService.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Services\\TransactionDemoService.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Services\\TransactionDemoService.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Services\\TransactionDemoService.cs",
+              "RelativeToolTip": "GameStoreAPI\\Services\\TransactionDemoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:35:57.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Program.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Program.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Program.cs",
+              "RelativeToolTip": "GameStoreAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:32:45.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "GameStoreAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:14:20.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Models\\Sale.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Models\\Sale.cs",
+              "RelativeToolTip": "GameStoreAPI\\Models\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:00:14.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Models\\Game.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Models\\Game.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Models\\Game.cs",
+              "RelativeToolTip": "GameStoreAPI\\Models\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:56:55.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "GameStoreAPI\\Models\\Customer.cs",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\Models\\Customer.cs",
+              "RelativeToolTip": "GameStoreAPI\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:53:49.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameStoreAPI.csproj",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI.csproj",
+              "RelativeDocumentMoniker": "GameStoreAPI\\GameStoreAPI.csproj",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI.csproj",
+              "RelativeToolTip": "GameStoreAPI\\GameStoreAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T06:50:19.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "GameStoreAPI\\appsettings.json",
+              "ToolTip": "D:\\Code related\\GameStoreAPI\\GameStoreAPI\\GameStoreAPI\\appsettings.json",
+              "RelativeToolTip": "GameStoreAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T06:48:51.932Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
